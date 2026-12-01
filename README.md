@@ -22,6 +22,9 @@ The website is designed to showcase travel destinations and encourage users to e
 - index.html
 - style.css
 - images/
+- ## Live Demo
+
+[View Live Website](https://saniyagarg.github.io/Landing-Page/)
 
 ## How to Run
 1. Download or clone this repository.
