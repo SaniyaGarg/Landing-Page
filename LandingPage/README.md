@@ -22,7 +22,7 @@ The website is designed to showcase beautiful travel destinations and encourage 
 
 ## Live Demo
 
-[Click Here to Visit Website](YOUR_LIVE_WEBSITE_LINK)
+[View Live Website](https://saniyagarg.github.io/Landing-Page/)
 
 ## Project Structure
 
