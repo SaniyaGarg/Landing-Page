@@ -15,6 +15,9 @@ This project is a modern and responsive landing page designed with a clean and a
 - HTML5
 - CSS3
 - JavaScript
+- ## Live Demo
+
+[View Landing Page](https://saniyagarg.github.io/Landing-Page/)
 
 ## Folder Structure
 ```text
